@@ -27,7 +27,9 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class GenericDoughnutChartDataProviderTest extends TestCase
 {
     private ConnectionConfiguration $connectionConfiguration;
+
     private MatomoRepository&Stub $repositoryStub;
+
     private LanguageService&Stub $languageServiceStub;
 
     protected function setUp(): void

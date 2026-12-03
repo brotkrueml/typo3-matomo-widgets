@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class ContentPiecesRegistration extends AbstractRegistration
 {
     private const METHOD = 'Contents.getContentPieces';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.contentPieces.parameters';
 
     protected $serviceIdSuffix = 'contents.contentPieces';

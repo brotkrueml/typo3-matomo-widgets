@@ -33,7 +33,9 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class CreateAnnotationController
 {
     private string $siteIdentifier;
+
     private \DateTimeImmutable $date;
+
     private string $note;
 
     public function __construct(

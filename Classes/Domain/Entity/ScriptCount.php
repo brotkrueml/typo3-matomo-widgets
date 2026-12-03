@@ -17,8 +17,11 @@ namespace Brotkrueml\MatomoWidgets\Domain\Entity;
 final class ScriptCount
 {
     private readonly string $script;
+
     private readonly string $line;
+
     private readonly string $column;
+
     private int $hits = 0;
 
     public function __construct(string $fullScriptUrlWithLineAndColumn)

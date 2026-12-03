@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class MostViewedPagesRegistration extends AbstractRegistration
 {
     private const METHOD = 'Actions.getPageUrls';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.mostViewedPages.parameters';
 
     protected $serviceIdSuffix = 'actions.mostViewedPages';

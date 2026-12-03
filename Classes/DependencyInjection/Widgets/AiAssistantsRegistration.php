@@ -23,7 +23,9 @@ use TYPO3\CMS\Dashboard\Widgets\DoughnutChartWidget;
 final class AiAssistantsRegistration extends AbstractRegistration
 {
     private const METHOD = 'Referrers.getAIAssistants';
+
     private const PARAMETERS_LIMIT = 'matomo_widgets.aiAssistants.limit';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.aiAssistants.parameters';
 
     protected $serviceIdSuffix = 'referrers.aiAssistants';

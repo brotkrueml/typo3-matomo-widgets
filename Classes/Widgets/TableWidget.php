@@ -29,6 +29,7 @@ class TableWidget implements WidgetInterface, AdditionalCssInterface, RequestAwa
     use WidgetTitleAdaptionTrait;
 
     private readonly WidgetConfigurationInterface $configuration;
+
     private ServerRequestInterface $request;
 
     /**

@@ -23,7 +23,9 @@ use TYPO3\CMS\Dashboard\Widgets\DoughnutChartWidget;
 final class BrowsersRegistration extends AbstractRegistration
 {
     private const METHOD = 'DevicesDetection.getBrowsers';
+
     private const PARAMETERS_LIMIT = 'matomo_widgets.browsers.limit';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.browsers.parameters';
 
     protected $serviceIdSuffix = 'devicesDetection.browsers';

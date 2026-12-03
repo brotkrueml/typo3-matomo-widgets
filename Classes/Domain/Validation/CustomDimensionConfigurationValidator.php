@@ -21,6 +21,7 @@ final class CustomDimensionConfigurationValidator
      * @var array<string, string|int>
      */
     private array $configuration = [];
+
     /**
      * @var int[]
      */

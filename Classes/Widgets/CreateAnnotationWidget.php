@@ -29,6 +29,7 @@ final class CreateAnnotationWidget implements WidgetInterface, RequestAwareWidge
     use WidgetTitleAdaptionTrait;
 
     private readonly WidgetConfigurationInterface $configuration;
+
     private ServerRequestInterface $request;
 
     /**

@@ -26,7 +26,9 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class AnnotationsTableDataProviderTest extends TestCase
 {
     private readonly ConnectionConfiguration $connectionConfiguration;
+
     private readonly MatomoRepository&MockObject $repositoryMock;
+
     private readonly PeriodResolver $periodResolver;
 
     protected function setUp(): void

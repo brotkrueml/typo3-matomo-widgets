@@ -22,7 +22,9 @@ use Symfony\Component\DependencyInjection\Reference;
 final class BounceRateRegistration extends AbstractRegistration
 {
     private const METHOD = 'VisitsSummary.get';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.bounceRate.parameters';
+
     private const PARAMETERS_SUBTITLE = 'matomo_widgets.bounceRate.subtitle';
 
     protected $serviceIdSuffix = 'visitsSummary.bounceRate';

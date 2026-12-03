@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Rector\CodingStyle\Rector\Catch_\CatchExceptionNameMatchingTypeRector;
 use Rector\Config\RectorConfig;
 use Rector\Php81\Rector\Array_\ArrayToFirstClassCallableRector;
 use Rector\PHPUnit\CodeQuality\Rector\Class_\PreferPHPUnitThisCallRector;
@@ -19,13 +20,12 @@ return RectorConfig::configure()
     ])
     ->withImportNames(
         importShortClasses: false,
-        removeUnusedImports: true,
     )
     ->withPreparedSets(
         deadCode: true,
         codeQuality: true,
+        codingStyle: true,
         typeDeclarations: true,
-        earlyReturn: true,
         phpunitCodeQuality: true,
     )
     ->withAttributesSets(
@@ -36,6 +36,7 @@ return RectorConfig::configure()
         ArrayToFirstClassCallableRector::class => [
             __DIR__ . '/Configuration/Services.php',
         ],
+        CatchExceptionNameMatchingTypeRector::class,
         PreferPHPUnitThisCallRector::class,
         SafeDeclareStrictTypesRector::class => [
             __DIR__ . '/ext_emconf.php',

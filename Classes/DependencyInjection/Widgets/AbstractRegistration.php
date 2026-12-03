@@ -22,7 +22,9 @@ use Symfony\Component\DependencyInjection\Loader\Configurator\ServicesConfigurat
 abstract class AbstractRegistration implements RegistrationInterface
 {
     protected const PROVIDER_ID_TEMPLATE = 'dashboard.provider.matomo_widgets.%s.%s';
+
     protected const SERVICE_ID_TEMPLATE = 'dashboard.widget.matomo_widgets.%s.%s';
+
     protected const ICON_IDENTIFIER = 'content-widget-matomo';
 
     /**

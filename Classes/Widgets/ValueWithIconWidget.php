@@ -26,6 +26,7 @@ final class ValueWithIconWidget implements WidgetInterface, RequestAwareWidgetIn
     use WidgetTitleAdaptionTrait;
 
     private readonly WidgetConfigurationInterface $configuration;
+
     private ServerRequestInterface $request;
 
     /**

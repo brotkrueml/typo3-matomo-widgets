@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class CampaignsRegistration extends AbstractRegistration
 {
     private const METHOD = 'Referrers.getCampaigns';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.campaigns.parameters';
 
     protected $serviceIdSuffix = 'referrers.campaigns';

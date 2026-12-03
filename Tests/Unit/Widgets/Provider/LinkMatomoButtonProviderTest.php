@@ -23,6 +23,7 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class LinkMatomoButtonProviderTest extends TestCase
 {
     private LanguageService&Stub $languageServiceStub;
+
     private LinkMatomoButtonProvider $subject;
 
     protected function setUp(): void

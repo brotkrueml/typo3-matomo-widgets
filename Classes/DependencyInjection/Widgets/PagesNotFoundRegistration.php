@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class PagesNotFoundRegistration extends AbstractRegistration
 {
     private const METHOD = 'Actions.getPageTitles';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.pagesNotFound.parameters';
 
     protected $serviceIdSuffix = 'actions.pagesNotFound';

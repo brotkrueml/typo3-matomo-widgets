@@ -28,11 +28,15 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class CustomDimensionsRegistration extends AbstractRegistration
 {
     protected const PROVIDER_ID_TEMPLATE = 'dashboard.provider.matomo_widgets.%s.%s.%d';
+
     protected const SERVICE_ID_TEMPLATE = 'dashboard.widget.matomo_widgets.%s.%s.%d';
+
     private const METHOD = 'CustomDimensions.getCustomDimension';
+
     private const PARAMETERS_PARAMETERS_TEMPLATE = 'matomo_widgets.customDimension%d.parameters';
 
     protected $serviceIdSuffix = 'customDimensions.customDimension';
+
     private readonly string $parametersName;
 
     public function __construct(
@@ -124,7 +128,8 @@ final class CustomDimensionsRegistration extends AbstractRegistration
 
     private function registerWidget(): void
     {
-        $title = $localisedTitle = $this->customDimension->title;
+        $title = $this->customDimension->title;
+        $localisedTitle = $this->customDimension->title;
         if ($this->matomoConfiguration->siteTitle !== '') {
             $title = \sprintf(
                 '%s: %s',

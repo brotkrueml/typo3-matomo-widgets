@@ -23,6 +23,7 @@ use TYPO3\CMS\Dashboard\Widgets\BarChartWidget;
 final class ActionsPerDayRegistration extends AbstractRegistration
 {
     private const METHOD = 'VisitsSummary.getActions';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.actionsPerDay.parameters';
 
     protected $serviceIdSuffix = 'visitsSummary.actionsPerDay';

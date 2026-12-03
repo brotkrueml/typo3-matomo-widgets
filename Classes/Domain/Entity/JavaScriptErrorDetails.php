@@ -19,14 +19,17 @@ use TYPO3\CMS\Backend\Utility\BackendUtility;
 final class JavaScriptErrorDetails
 {
     private int $lastAppearance = 0;
+
     /**
      * @var array<string, BrowserCount>
      */
     private array $browsers = [];
+
     /**
      * @var array<string, UrlCount>
      */
     private array $urls = [];
+
     /**
      * @var array<string, ScriptCount>
      */

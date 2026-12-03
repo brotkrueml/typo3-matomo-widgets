@@ -22,6 +22,7 @@ use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
 final class LanguageParameterResolverTest extends TestCase
 {
     private BackendUserAuthentication&Stub $backendUserStub;
+
     private LanguageParameterResolver $subject;
 
     protected function setUp(): void

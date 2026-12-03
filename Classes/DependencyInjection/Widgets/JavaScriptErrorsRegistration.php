@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class JavaScriptErrorsRegistration extends AbstractRegistration
 {
     private const METHOD = 'Events.getName';
+
     public const PARAMETERS_PARAMETERS = 'matomo_widgets.javaScriptErrors.parameters';
 
     protected $serviceIdSuffix = 'events.javaScriptErrors';

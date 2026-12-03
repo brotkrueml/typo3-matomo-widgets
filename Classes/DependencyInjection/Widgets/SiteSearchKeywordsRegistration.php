@@ -23,6 +23,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class SiteSearchKeywordsRegistration extends AbstractRegistration
 {
     private const METHOD = 'Actions.getSiteSearchKeywords';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.siteSearchKeywords.parameters';
 
     protected $serviceIdSuffix = 'actions.siteSearchKeywords';

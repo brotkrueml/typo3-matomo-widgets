@@ -27,7 +27,9 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class GenericTableDataProviderTest extends TestCase
 {
     private ConnectionConfiguration $connectionConfiguration;
+
     private LanguageService&Stub $languageServiceStub;
+
     private PeriodResolverInterface $periodResolverStub;
 
     protected function setUp(): void

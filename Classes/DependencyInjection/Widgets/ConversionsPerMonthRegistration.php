@@ -23,6 +23,7 @@ use TYPO3\CMS\Dashboard\Widgets\BarChartWidget;
 final class ConversionsPerMonthRegistration extends AbstractRegistration
 {
     private const METHOD = 'Goals.get';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.conversionsPerMonth.parameters';
 
     protected $serviceIdSuffix = 'goals.conversionsPerMonth';

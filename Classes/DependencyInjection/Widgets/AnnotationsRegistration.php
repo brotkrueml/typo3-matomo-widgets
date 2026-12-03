@@ -22,6 +22,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class AnnotationsRegistration extends AbstractRegistration
 {
     private const METHOD = 'Annotations.getAll';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.annotations.parameters';
 
     protected $serviceIdSuffix = 'annotations.getAll';

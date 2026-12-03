@@ -39,9 +39,13 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class CreateAnnotationControllerTest extends TestCase
 {
     private FrontendInterface&MockObject $cacheMock;
+
     private MatomoRepository&Stub $matomoRepositoryStub;
+
     private CreateAnnotationController $subject;
+
     private BackendUserAuthentication&Stub $backendUserStub;
+
     private ServerRequestInterface&Stub $serverRequestStub;
 
     protected function setUp(): void

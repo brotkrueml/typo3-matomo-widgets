@@ -24,6 +24,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class BrowserPluginsRegistration extends AbstractRegistration
 {
     private const METHOD = 'DevicePlugins.getPlugin';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.browserPlugins.parameters';
 
     protected $serviceIdSuffix = 'devicePlugins.plugin';

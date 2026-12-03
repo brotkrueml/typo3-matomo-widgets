@@ -25,6 +25,7 @@ use Symfony\Component\DependencyInjection\Reference;
 final class CountriesRegistration extends AbstractRegistration
 {
     private const METHOD = 'UserCountry.getCountry';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.country.parameters';
 
     protected $serviceIdSuffix = 'userCountry.country';

@@ -22,6 +22,7 @@ final readonly class PagesNotFoundPathDecorator implements DecoratorInterface
     private const LLL_REFERRER = Extension::LANGUAGE_PATH_DASHBOARD . ':referrer';
 
     private string $regex;
+
     private bool $isPathBeforeReferrer;
 
     public function __construct(string $template)

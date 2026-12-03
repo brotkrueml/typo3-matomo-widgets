@@ -23,7 +23,9 @@ use TYPO3\CMS\Dashboard\Widgets\DoughnutChartWidget;
 final class OsFamiliesRegistration extends AbstractRegistration
 {
     private const METHOD = 'DevicesDetection.getOsFamilies';
+
     private const PARAMETERS_LIMIT = 'matomo_widgets.osFamilies.limit';
+
     private const PARAMETERS_PARAMETERS = 'matomo_widgets.osFamilies.parameters';
 
     protected $serviceIdSuffix = 'devicesDetection.osFamilies';

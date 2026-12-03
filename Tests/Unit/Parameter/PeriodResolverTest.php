@@ -24,6 +24,7 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 final class PeriodResolverTest extends TestCase
 {
     private PeriodResolver $subject;
+
     private LanguageService&Stub $languageServiceStub;
 
     protected function setUp(): void

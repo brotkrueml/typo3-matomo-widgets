@@ -28,8 +28,11 @@ use TYPO3\CMS\Core\EventDispatcher\NoopEventDispatcher;
 final class MatomoRepositoryTest extends TestCase
 {
     private MatomoConnector&MockObject $connectorMock;
+
     private FrontendInterface&Stub $cacheStub;
+
     private ConnectionConfiguration $connectionConfiguration;
+
     private MatomoRepository $subject;
 
     protected function setUp(): void

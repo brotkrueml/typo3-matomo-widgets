@@ -24,7 +24,9 @@ use PHPUnit\Framework\TestCase;
 final class GenericValueDataProviderTest extends TestCase
 {
     private ConnectionConfiguration $connectionConfiguration;
+
     private MatomoRepository&Stub $repositoryStub;
+
     private GenericValueDataProvider $subject;
 
     protected function setUp(): void

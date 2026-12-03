@@ -20,6 +20,7 @@ final class BrowserCount
      * @var array<string, int>
      */
     private array $versions = [];
+
     private int $hits = 0;
 
     public function __construct(

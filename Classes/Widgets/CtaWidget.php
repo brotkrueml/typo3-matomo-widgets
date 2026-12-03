@@ -26,10 +26,12 @@ final class CtaWidget implements WidgetInterface, RequestAwareWidgetInterface
     use WidgetTitleAdaptionTrait;
 
     private readonly WidgetConfigurationInterface $configuration;
+
     /**
      * @var array<string, string>
      */
     private readonly array $options;
+
     private ServerRequestInterface $request;
 
     /**
