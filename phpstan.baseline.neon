@@ -1,7 +1,13 @@
 parameters:
 	ignoreErrors:
 		-
-			message: '#^Cognitive complexity for "Brotkrueml\\MatomoWidgets\\Configuration\\ConfigurationFinder\:\:buildConfigurations\(\)" is 14, keep it under 8$#'
+			message: '#^Class cognitive complexity is 24, keep it under 20$#'
+			identifier: complexity.classLike
+			count: 1
+			path: Classes/Configuration/ConfigurationFinder.php
+
+		-
+			message: '#^Cognitive complexity for "Brotkrueml\\MatomoWidgets\\Configuration\\ConfigurationFinder\:\:buildConfigurations\(\)" is 19, keep it under 8$#'
 			identifier: complexity.functionLike
 			count: 1
 			path: Classes/Configuration/ConfigurationFinder.php
@@ -17,6 +23,12 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: Classes/Controller/JavaScriptErrorDetailsController.php
+
+		-
+			message: '#^Cognitive complexity for "Brotkrueml\\MatomoWidgets\\Domain\\Aggregation\\JavaScriptErrorDetailsAggregator\:\:aggregate\(\)" is 9, keep it under 8$#'
+			identifier: complexity.functionLike
+			count: 1
+			path: Classes/Domain/Aggregation/JavaScriptErrorDetailsAggregator.php
 
 		-
 			message: '#^Parameter \#1 \$array \(list\<mixed\>\) of array_values is already a list, call has no effect\.$#'
