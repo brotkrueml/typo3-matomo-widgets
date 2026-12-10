@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Compatibility with Matomo 6
+
 ## [4.0.1] - 2026-09-22
 
 ### Fixed

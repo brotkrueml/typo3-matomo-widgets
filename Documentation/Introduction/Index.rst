@@ -16,7 +16,7 @@ What does it do?
 ================
 
 The extension provides charts for various `Matomo`_ reports via the
-`Reporting API`_.
+`Reporting API`_. It supports Matomo 5 and 6.
 
 The default parameters of the widgets can be adjusted to your needs, for
 example, in the *Visits per month* widget display 24 month instead of 12 months.
