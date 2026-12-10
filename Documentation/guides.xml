@@ -16,8 +16,8 @@
     />
     <project
         title="Matomo Widgets"
-        release="4.0.1"
-        version="4.0"
+        release="4.1.0-dev"
+        version="4.1"
         copyright="since 2020 by Chris Müller"
     />
     <inventory
