@@ -11,6 +11,9 @@ and this project adheres to `Semantic Versioning <https://semver.org/spec/v2.0.0
 `Unreleased <https://github.com/brotkrueml/typo3-matomo-widgets/compare/v4.0.1...HEAD>`_
 --------------------------------------------------------------------------------------------
 
+[4.1.0] - 2026-12-10
+--------------------
+
 Added
 ^^^^^
 

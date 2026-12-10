@@ -74,7 +74,7 @@
 				"providesPackages": {}
 			},
 			"extension-key": "matomo_widgets",
-			"version": "4.1.0-dev",
+			"version": "4.1.0",
 			"web-dir": ".Build/web"
 		}
 	}
